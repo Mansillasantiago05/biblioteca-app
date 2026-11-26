@@ -1,0 +1,14 @@
+<h2>Agregar Libro</h2>
+<form (ngSubmit)="onAgregar()">
+  <label>Título:</label><br>
+  <input type="text" [(ngModel)]="nuevoLibro.titulo" name="titulo" required><br><br>
+  <label>Autor:</label><br>
+  <input type="text" [(ngModel)]="nuevoLibro.autor" name="autor" required><br><br>
+  <label>Año:</label><br>
+  <input type="number" [(ngModel)]="nuevoLibro.anio" name="anio" required><br><br>
+  <label>Género:</label><br>
+  <input type="text" [(ngModel)]="nuevoLibro.genero" name="genero" required><br><br>
+  <label>Resumen:</label><br>
+  <textarea [(ngModel)]="nuevoLibro.resumen" name="resumen" required></textarea><br><br>
+  <button type="submit">Agregar</button>
+</form>

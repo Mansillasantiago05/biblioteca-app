@@ -1,0 +1,18 @@
+<h2>Lista de Libros</h2>
+
+<!-- Como libros puede ser null al principio por el async, primero preguntamos si hay algo -->
+@if (libros) {
+  <ul>
+    @for (libro of libros; track libro.id) {
+      <li>
+        {{ libro.titulo }}
+        <button (click)="onSeleccionar(libro)">Ver detalles</button>
+        <button (click)="onEliminar(libro.id, $event)">Eliminar</button>
+      </li>
+    } @empty {
+      <p>No hay libros todavía.</p>
+    }
+  </ul>
+} @else {
+  <p>Cargando libros...</p>
+}
